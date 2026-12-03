@@ -1,7 +1,7 @@
 /* ==========================================================================
    Hari Sujan - Modern Portfolio Interactive Features
    ========================================================================== */
-
+console.log("main.js connected");
 document.addEventListener('DOMContentLoaded', () => {
   // Navigation elements
   const header = document.querySelector('.header');
@@ -9,6 +9,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const navbar = document.querySelector('.navbar');
   const navLinks = document.querySelectorAll('.navbar .nav-link');
   const sections = document.querySelectorAll('section');
+
+  
 
   // 1. Mobile Menu Toggle
   if (menuIcon && navbar) {
@@ -24,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
+  
 
   // 2. Sticky Header and Active Section Highlight on Scroll
   window.addEventListener('scroll', () => {
